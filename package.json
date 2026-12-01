@@ -43,7 +43,7 @@
     "globals": "17.14.0"
   },
   "devDependencies": {
-    "@podium/semantic-release-config": "3.0.8",
+    "@podium/semantic-release-config": "3.0.9",
     "eslint": "9.39.5",
     "prettier": "3.9.10",
     "rimraf": "6.1.3",
