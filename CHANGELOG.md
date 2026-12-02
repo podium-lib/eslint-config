@@ -1,3 +1,10 @@
+## [2.0.22](https://github.com/podium-lib/eslint-config/compare/v2.0.21...v2.0.22) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** update dependency globals to v17.15.0 ([#96](https://github.com/podium-lib/eslint-config/issues/96)) ([c3338b9](https://github.com/podium-lib/eslint-config/commit/c3338b92c83d43cad6f46142cf7ff647de359674))
+
 ## [2.0.21](https://github.com/podium-lib/eslint-config/compare/v2.0.20...v2.0.21) (2026-11-27)
 
 
