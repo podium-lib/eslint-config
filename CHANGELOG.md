@@ -1,3 +1,10 @@
+## [2.0.25](https://github.com/podium-lib/eslint-config/compare/v2.0.24...v2.0.25) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-config-prettier to v10.3.0 ([#99](https://github.com/podium-lib/eslint-config/issues/99)) ([42b9ce2](https://github.com/podium-lib/eslint-config/commit/42b9ce2db3cab7cc213755e6446ee829765d6877))
+
 ## [2.0.24](https://github.com/podium-lib/eslint-config/compare/v2.0.23...v2.0.24) (2026-12-22)
 
 
